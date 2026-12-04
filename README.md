@@ -3,7 +3,7 @@
 Reusable GitHub Actions for [Unified Platform Dogfooding](https://docs.google.com/document/d/1uYRuki3lQEfhbUbqHXXsyXZZViYVk5lSSuxXk22uz3g/)
 at SonarSource.
 
-Maintained by the **Platform Engineering Experience squad** (`@sonarsource/platform-eng-xp-squad`).
+Maintained by the **Platform Engineering Experience squad** (`@sonarsource/platform-engineering-xp-squad`).
 
 ## Actions
 
